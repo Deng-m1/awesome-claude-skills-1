@@ -176,6 +176,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Meeting Insights Analyzer](./meeting-insights-analyzer/) - Analyzes meeting transcripts to uncover behavioral patterns including conflict avoidance, speaking ratios, filler words, and leadership style.
 - [NotebookLM Integration](https://github.com/PleasePrompto/notebooklm-skill) - Lets Claude Code chat directly with NotebookLM for source-grounded answers based exclusively on uploaded documents. *By [@PleasePrompto](https://github.com/PleasePrompto)*
 - [Twitter Algorithm Optimizer](./twitter-algorithm-optimizer/) - Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit tweets to improve engagement and visibility.
+- [Maliang De-AI](https://github.com/Deng-m1/maliang-deai) - Bilingual (Chinese & English) AI writing-pattern scanner, 5-domain style rubric (`fiction`, `article`, `academic`, `business`, `marketing`), and Fact-Lock verification skill with bundled stdio MCP server (`@maliangwriter/deai-mcp`).
 
 ### Creative & Media
 
